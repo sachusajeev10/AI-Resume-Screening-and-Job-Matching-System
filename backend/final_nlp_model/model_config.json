@@ -1,0 +1,11 @@
+{
+    "model_name": "NLP Resume Screening and Job Matching",
+    "model_version": "1.0",
+    "vectorization": "TF-IDF",
+    "similarity_method": "Cosine Similarity",
+    "cosine_weight": 0.6,
+    "skill_weight": 0.4,
+    "total_resumes": 2481,
+    "total_skills": 43,
+    "skill_alias_recognition": true
+}
